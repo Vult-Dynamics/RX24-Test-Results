@@ -5,7 +5,7 @@
 <h1 align="center">RX24 Test Results</h1>
 
 <p align="center">
-  Public test data for the <b>Vult RX24</b>, an NDAA-compliant 2.4 GHz ExpressLRS receiver designed and built in the USA.
+  Public test data for the <b>Vult RX24</b>, an NDAA-compliant 2.4 GHz receiver designed and built in the USA. Compatible with ExpressLRS, running <a href="https://github.com/Vult-Dynamics/ExpressLRS/tree/vult/3.5">ExpressLRS 3.5.6 (Vult fork)</a>.
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 <p align="center">
   <a href="https://www.vultdynamics.com/products/electronics/2-4ghz-elrs-rx-nano"><b>Product page</b></a>
   &nbsp;|&nbsp;
-  <a href="https://github.com/Vult-Dynamics/ExpressLRS"><b>Vult ExpressLRS firmware</b></a>
+  <a href="https://github.com/Vult-Dynamics/ExpressLRS/tree/vult/3.5"><b>Firmware: ExpressLRS 3.5.6 (Vult fork)</b></a>
   &nbsp;|&nbsp;
   <a href="https://www.vultdynamics.com"><b>vultdynamics.com</b></a>
 </p>
@@ -38,7 +38,8 @@ This is where Vult Dynamics publishes every test result for the RX24 receiver. B
 | --- | --- |
 | Radio | Semtech SX1280, 2.4 GHz |
 | MCU | ST STM32L432 |
-| Firmware | ExpressLRS 3.5.6 (Vult fork, `vult/3.5` branch) |
+| Firmware | Running ExpressLRS 3.5.6, [Vult fork](https://github.com/Vult-Dynamics/ExpressLRS/tree/vult/3.5) (`vult/3.5` branch) |
+| Compatibility | Compatible with ExpressLRS |
 | Antenna | U.FL |
 | FC interface | 4 solder pads: 5V, GND, TX, RX (CRSF) |
 | Board | 22 x 15 mm, 4 layers |
@@ -57,7 +58,7 @@ This is where Vult Dynamics publishes every test result for the RX24 receiver. B
 | Item | Value |
 | --- | --- |
 | Radio | RadioMaster Pocket |
-| TX module | ExpressLRS 3.5.6 (Vult fork and standard ELRS) |
+| TX module | Running ExpressLRS 3.5.6 ([Vult fork](https://github.com/Vult-Dynamics/ExpressLRS/tree/vult/3.5) and standard ExpressLRS) |
 | Antenna | 2.4 GHz T antenna |
 | Flight controller | F7 (general reference) |
 | Betaflight | 2026.6.1 |
@@ -68,7 +69,7 @@ This is where Vult Dynamics publishes every test result for the RX24 receiver. B
 | # | Test | Date | Result | Notes |
 | --- | --- | --- | --- | --- |
 | 1 | Pre-power short check | Dec 8 | **Pass** (B1, B2, B3) | No shorts from the 5V pad or the 3.3 V rail to GND on any board. All three boards flashed and powered on |
-| 2 | Bind and telemetry | Dec 8 | **Pass** (B1) | Bound to both the Vult ELRS fork and standard ELRS 3.5.6 as soon as powered. RSSI and LQ telemetry updating |
+| 2 | Bind and telemetry | Dec 8 | **Pass** (B1) | Bound to transmitters running both the [Vult fork](https://github.com/Vult-Dynamics/ExpressLRS/tree/vult/3.5) and standard ExpressLRS 3.5.6 as soon as powered. RSSI and LQ telemetry updating |
 | 3 | Bench signal at 1 m | Dec 8 | **Pass** (B1) | RSSI -25 dBm average and lowest, LQ 100% lowest, SNR 13 dB average. No disconnects |
 | 4 | Every packet rate | Dec 9 | **Pass** (B1) | 100% LQ on every rate. RSSI held between -23 and -26 dBm |
 | 5 | Failsafe (props off) | Dec 9 | **Pass** (B1, 10 of 10) | Failsafe hover then drop on link loss every cycle. Link recovered every time |
