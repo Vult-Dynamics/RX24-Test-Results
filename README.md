@@ -107,12 +107,6 @@ RX24-Test-Results/
 
 New test campaigns get their own folder at the top level.
 
-## Coming next
-
-- Bench results for Boards 2 and 3, and the reference receiver comparison
-- Flight and range testing
-- FCC certification
-
 ---
 
 <p align="center">
