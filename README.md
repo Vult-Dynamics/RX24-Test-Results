@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/vult-logo.png" alt="Vult Dynamics" width="420">
-</p>
-
 <h1 align="center">RX24 Test Results</h1>
 
 <p align="center">
