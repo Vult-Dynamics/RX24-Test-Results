@@ -87,11 +87,10 @@ This is where Vult Dynamics publishes every test result for the RX24 receiver. B
 
 | File | Contents |
 | --- | --- |
-| [test-page-1.jpg](Bench%20Test%20Results/test-page-1.jpg) | Test setup and Test 1, pre-power short check |
-| [test-page-2.jpg](Bench%20Test%20Results/test-page-2.jpg) | Test 2, bind and telemetry. Test 3, bench signal vs reference |
-| [test-page-3.jpg](Bench%20Test%20Results/test-page-3.jpg) | Procedure for Tests 4 and 5 |
-| [test-page-4.jpg](Bench%20Test%20Results/test-page-4.jpg) | Test 4, every packet rate |
-| [test-page-5.jpg](Bench%20Test%20Results/test-page-5.jpg) | Test 5, failsafe |
+| [test-results-page-1.jpg](Bench%20Test%20Results/test-results-page-1.jpg) | Test setup and Test 1, pre-power short check |
+| [test-results-page-2.jpg](Bench%20Test%20Results/test-results-page-2.jpg) | Test 2, bind and telemetry. Test 3, bench signal vs reference |
+| [test-results-page-3.jpg](Bench%20Test%20Results/test-results-page-3.jpg) | Test 4, every packet rate |
+| [test-results-page-4.jpg](Bench%20Test%20Results/test-results-page-4.jpg) | Test 5, failsafe |
 
 ## Repository layout
 
